@@ -1,0 +1,43 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Des Dishes",
+    "description": "",
+    "home_page_url": "https://DesDishes.com",
+    "feed_url": "https://DesDishes.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Desiree Clark"
+    },
+    "items": [
+        {
+            "id": "https://DesDishes.com/test/index.html",
+            "url": "https://DesDishes.com/test/index.html",
+            "title": "Test",
+            "summary": "This is a test Postn",
+            "content_html": "<p>This is a test Postn</p>",
+            "author": {
+                "name": "Desiree Clark"
+            },
+            "tags": [
+                   "Breakfast"
+            ],
+            "date_published": "2026-04-15T19:51:02-05:00",
+            "date_modified": "2026-04-15T20:00:43-05:00"
+        },
+        {
+            "id": "https://DesDishes.com/hot-fudge-cake/index.html",
+            "url": "https://DesDishes.com/hot-fudge-cake/index.html",
+            "title": "Hot Fudge Cake",
+            "summary": "Ingredients Cake Hot fudge sauce Directions",
+            "content_html": "\n  <p>\n    Ingredients\n  </p>\n\n  <p>\n    Cake\n  </p>\n\n  <ul>\n    <li>120g (1 cup) flour<br><br></li><li>150g (3/4 cup) sugar<br><br></li><li>21g (1/4 cup) cocoa powder<br><br></li><li>2 tsp baking powder<br><br></li><li>1/4 tsp salt<br><br></li><li>1/2 cup milk<br><br></li><li>1/4 cup vegetable oil<br><br></li><li>Vanilla</li>\n  </ul>\n\n  <p>\n    Hot fudge sauce\n  </p>\n\n  <ul>\n    <li>100g (1/2 cup) sugar<br><br></li><li>106g (1/2 cup) brown sugar<br><br></li><li>21g (1/4 cup) cocoa powder<br><br></li><li>1 1/4 cup boiling water</li>\n  </ul>\n\n  <p>\n    Directions\n  </p>\n\n  <ul>\n    <li>Whisk dry ingredients for the cake.<br><br></li><li>Add the wet ingredients. Spread batter into greased 8×8 pan.<br><br></li><li>Whisk dry ingredients for the hot fudge sauce, and sprinkle over the top of the batter.<br><br></li><li>Very carefully and slowly pour the boiling water over the top. Do not mix!<br>Bake 350°F for 35-40 minutes, or until the center is almost set. The top will look cooked but it will be gooey underneath. Serve with vanilla ice cream!</li>\n  </ul>\n\n  <p>\n    \n  </p>",
+            "author": {
+                "name": "Desiree Clark"
+            },
+            "tags": [
+                   "Baking"
+            ],
+            "date_published": "2026-04-15T19:50:52-05:00",
+            "date_modified": "2026-04-15T19:50:52-05:00"
+        }
+    ]
+}

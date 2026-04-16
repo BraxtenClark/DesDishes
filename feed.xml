@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Des Dishes</title>
+    <link href="https://DesDishes.com/feed.xml" rel="self" />
+    <link href="https://DesDishes.com" />
+    <updated>2026-04-15T20:00:43-05:00</updated>
+    <author>
+        <name>Desiree Clark</name>
+    </author>
+    <id>https://DesDishes.com</id>
+
+    <entry>
+        <title>Test</title>
+        <author>
+            <name>Desiree Clark</name>
+        </author>
+        <link href="https://DesDishes.com/test/index.html"/>
+        <id>https://DesDishes.com/test/index.html</id>
+            <category term="Breakfast"/>
+
+        <updated>2026-04-15T19:51:02-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    This is a test Postn
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>This is a test Postn</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Hot Fudge Cake</title>
+        <author>
+            <name>Desiree Clark</name>
+        </author>
+        <link href="https://DesDishes.com/hot-fudge-cake/index.html"/>
+        <id>https://DesDishes.com/hot-fudge-cake/index.html</id>
+            <category term="Baking"/>
+
+        <updated>2026-04-15T19:50:52-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Ingredients Cake Hot fudge sauce Directions
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    Ingredients
+  </p>
+
+  <p>
+    Cake
+  </p>
+
+  <ul>
+    <li>120g (1 cup) flour<br><br></li><li>150g (3/4 cup) sugar<br><br></li><li>21g (1/4 cup) cocoa powder<br><br></li><li>2 tsp baking powder<br><br></li><li>1/4 tsp salt<br><br></li><li>1/2 cup milk<br><br></li><li>1/4 cup vegetable oil<br><br></li><li>Vanilla</li>
+  </ul>
+
+  <p>
+    Hot fudge sauce
+  </p>
+
+  <ul>
+    <li>100g (1/2 cup) sugar<br><br></li><li>106g (1/2 cup) brown sugar<br><br></li><li>21g (1/4 cup) cocoa powder<br><br></li><li>1 1/4 cup boiling water</li>
+  </ul>
+
+  <p>
+    Directions
+  </p>
+
+  <ul>
+    <li>Whisk dry ingredients for the cake.<br><br></li><li>Add the wet ingredients. Spread batter into greased 8×8 pan.<br><br></li><li>Whisk dry ingredients for the hot fudge sauce, and sprinkle over the top of the batter.<br><br></li><li>Very carefully and slowly pour the boiling water over the top. Do not mix!<br>Bake 350°F for 35-40 minutes, or until the center is almost set. The top will look cooked but it will be gooey underneath. Serve with vanilla ice cream!</li>
+  </ul>
+
+  <p>
+    
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
