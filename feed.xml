@@ -3,12 +3,50 @@
     <title>Des Dishes</title>
     <link href="https://DesDishes.com/feed.xml" rel="self" />
     <link href="https://DesDishes.com" />
-    <updated>2026-04-15T20:00:43-05:00</updated>
+    <updated>2026-04-15T20:49:53-05:00</updated>
     <author>
         <name>Desiree Clark</name>
     </author>
     <id>https://DesDishes.com</id>
 
+    <entry>
+        <title>Mini Quiches</title>
+        <author>
+            <name>Desiree Clark</name>
+        </author>
+        <link href="https://DesDishes.com/mini-quiches/index.html"/>
+        <id>https://DesDishes.com/mini-quiches/index.html</id>
+            <category term="Breakfast"/>
+
+        <updated>2026-04-15T20:49:34-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Ingredients Directions Fill muffin tins with pie crust. Whisk together the rest of the ingredients. Add whatever mix-ins you desire.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p><strong>Ingredients</strong></p>
+<ul class="wp-block-list">
+<li>Pie crust (homemade or store bought)</li>
+<li>2 eggs</li>
+<li>1/2 cup milk</li>
+<li>1/4 cup parmesan</li>
+<li>Garlic powder, onion powder, dried parsley</li>
+<li>Salt and pepper</li>
+<li>Whatever mix-ins you like (cheddar, broccoli, bacon, peppers, etc.)</li>
+</ul>
+<p><strong>Directions</strong></p>
+<ol class="wp-block-list">
+<li>Fill muffin tins with pie crust.</li>
+<li>Whisk together the rest of the ingredients.</li>
+<li>Add whatever mix-ins you desire.</li>
+<li>Pour the egg mixture into each “muffin.”</li>
+<li>Bake at 350°F for about 35 minutes or until golden brown.</li>
+</ol>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Test</title>
         <author>
@@ -16,7 +54,7 @@
         </author>
         <link href="https://DesDishes.com/test/index.html"/>
         <id>https://DesDishes.com/test/index.html</id>
-            <category term="Breakfast"/>
+            <category term="Side Dish"/>
 
         <updated>2026-04-15T19:51:02-05:00</updated>
             <summary type="html">
